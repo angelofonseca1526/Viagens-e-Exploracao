@@ -1,0 +1,1 @@
+{"expo":{"name":"VoyageTrack","slug":"voyagetrack","version":"0.1.0","orientation":"portrait","userInterfaceStyle":"automatic","ios":{"supportsTablet":false,"bundleIdentifier":"com.voyagetrack.mobile"},"android":{"package":"com.voyagetrack.mobile"},"plugins":["expo-location"]}}
